@@ -306,6 +306,11 @@
             z-index: 1;
         }
 
+        .project-card .status.active {
+            background: rgba(0, 217, 255, 0.2);
+            color: var(--accent);
+        }
+
         .project-card .features {
             list-style: none;
             margin-top: 20px;
@@ -520,8 +525,20 @@
         <h2 class="section-title">📂 Projects</h2>
         <div class="projects-grid">
             <div class="project-card">
+                <h3><a href="https://github.com/amogus-gggy/telecommunicator" target="_blank">Telecommunicator</a></h3>
+                <p><strong>Self-Hosted E2EE Messenger</strong></p>
+                <span class="status active">🟢 Active</span>
+                <ul class="features">
+                    <li>End-to-end encryption</li>
+                    <li>FastAPI backend</li>
+                    <li>Flet frontend</li>
+                </ul>
+                <a href="https://github.com/amogus-gggy/telecommunicator" target="_blank" class="github-link">🔗 View on GitHub</a>
+            </div>
+            <div class="project-card">
                 <h3><a href="https://github.com/amogus-gggy/PyLockWare" target="_blank">PyLockWare SDK</a></h3>
                 <p><strong>Python 3 AST Obfuscator</strong></p>
+                <span class="status">⏸️ On Hold</span>
                 <ul class="features">
                     <li>🔒 Anti-analysis techniques</li>
                     <li>🔐 String encryption</li>
@@ -540,17 +557,6 @@
                     <li>ASGI compliant</li>
                 </ul>
                 <a href="https://github.com/amogus-gggy/AltAPI" target="_blank" class="github-link">🔗 View on GitHub</a>
-            </div>
-            <div class="project-card">
-                <h3><a href="https://github.com/amogus-gggy/telecommunicator" target="_blank">Telecommunicator</a></h3>
-                <p><strong>Self-Hosted E2EE Messenger</strong></p>
-                <span class="status">⏸️ On Hold</span>
-                <ul class="features">
-                    <li>End-to-end encryption</li>
-                    <li>FastAPI backend</li>
-                    <li>Flet frontend</li>
-                </ul>
-                <a href="https://github.com/amogus-gggy/telecommunicator" target="_blank" class="github-link">🔗 View on GitHub</a>
             </div>
         </div>
     </section>
